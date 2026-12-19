@@ -44,6 +44,19 @@ PORTFOLIO_QUERY_KEYWORDS = {
     "kyndryl",
     "ai",
     "data engineer",
+    "forward deployed",
+    "forward-deployed",
+    "fde",
+    "agentic",
+    "langgraph",
+    "mcp",
+    "hitl",
+    "cra",
+    "rca",
+    "glpi",
+    "trino",
+    "pgvector",
+    "fastapi",
     "contact",
 }
 
@@ -190,19 +203,31 @@ def _structured_summary_reply(user_input: str, docs):
 
     background = _pick_best_line(
         lines,
-        ["years", "experience", "data engineer", "ai/ml", "kyndryl", "developer"],
+        [
+            "years", "experience", "forward-deployed", "forward deployed", "fde",
+            "data engineer", "service management", "kyndryl",
+        ],
     )
     projects = _pick_best_line(
         lines,
-        ["agent", "agents", "project", "projects", "langgraph", "langchain", "aiops"],
+        [
+            "agent", "agents", "project", "projects", "cra", "rca", "remediation",
+            "endpoint", "langgraph", "langchain", "mcp", "aiops",
+        ],
     )
     skills = _pick_best_line(
         lines,
-        ["skills", "python", "sql", "elasticsearch", "kubernetes", "aws", "azure", "rag"],
+        [
+            "skills", "python", "sql", "elasticsearch", "kubernetes", "trino",
+            "pgvector", "fastapi", "rag", "mcp", "hitl",
+        ],
     )
     impact = _pick_best_line(
         lines,
-        ["reduced", "saved", "manual", "hours", "sla", "improved", "percent", "%"],
+        [
+            "1,100", "1100", "workshop", "milan", "approval", "validated", "enabled",
+            "ticket", "tickets", "sla", "quality", "governance",
+        ],
     )
 
     chosen = [line for line in [background, projects, skills, impact] if line]
@@ -245,12 +270,21 @@ def _portfolio_grounded_reply(user_input: str):
     priority_terms = [
         "experience",
         "kyndryl",
+        "forward-deployed",
+        "forward deployed",
+        "fde",
         "data engineer",
-        "ai/ml",
+        "service management",
         "langgraph",
         "langchain",
-        "manual intervention",
-        "engineer-hours",
+        "mcp",
+        "hitl",
+        "cra",
+        "rca",
+        "1,100",
+        "1100",
+        "workshop",
+        "milan",
         "sla",
         "years",
     ]

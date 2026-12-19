@@ -22,7 +22,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 st.set_page_config(page_title="Portfolio AI Agent", layout="centered")
 st.title("Portfolio AI Assistant")
-st.caption("Ask about Subramanya's work, upload files for analysis, or request current events.")
+st.caption("Ask about Subramanya's forward-deployed AI work, upload files for analysis, or request current events.")
 
 
 SUPPORTED_EXTENSIONS = {".pdf", ".txt", ".docx", ".csv"}

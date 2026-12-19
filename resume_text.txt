@@ -1,61 +1,74 @@
 SUBRAMANYA SHARMA B.G.
-subramanyasharma987@gmail.com  |  +91-9901526720  |  GitHub  |  LinkedIn  |  CodeChef
+Bengaluru, India | +91 9901526720 | subramanyasharma987@gmail.com
+linkedin.com/in/subramanya-sharma-b-g | github.com/subbusharma123 | subramanya-portfolio.onrender.com
 PROFESSIONAL SUMMARY
-AI & Data Engineer with 2.5+ years building agentic AI, observability platforms, and production data pipelines. I design and ship autonomous
-agents and analytics workflows that convert operational telemetry into decision-ready insights, reduce manual toil, and deliver measurable cost savings.
-Core strengths: Elasticsearch, Python, ETL design, RAG-enabled agents, Kibana visualizations, and scalable monitoring pipelines.
-EXPERIENCE
-Kyndryl Solutions  |  Data Engineer & AI/ML Developer Sep 2023 - Present
-Bengaluru, India
-- Designed & developed 6 AI-powered agents -- Change Request Risk Assessment, Business SLA Breach Prediction, Event-Correlation-Bridge,
-Incident Correlation with Historical Data, Actionable-Insights-Agent, and Incident-Assignment-Agent -- using LangGraph, LangChain, and LLMs.
-- Automated risk evaluation, SLA monitoring, incident correlation, and intelligent ticket assignment -- reducing manual intervention by ~60%, saving
-an estimated 200+ engineer-hours/month and ~$150K+ annually in operational costs for the customer.
-- Analyzed large datasets with Elasticsearch, Kibana, and SQL, delivering insights that enhanced customer deliverables and informed strategy.
-- Designed intuitive Kibana dashboards to present clear, actionable data visualizations, enabling stakeholders to drive efficient and informed business
-strategies.
-- Ensured data accuracy and quality through rigorous validation, ETL processes, and SQL scripting in Elasticsearch, reducing data processing times
-by ~40% and enhancing operational efficiency for client deliverables.
-- Collaborated with support teams using ServiceNow (SNOW) for ticket tracking and incident resolution, escalating over 150 technical support issues
-related to production and PSE environments, while integrating Logstash for streamlined data pipelines.
-- Maintained end-to-end ticket ownership with MTTR <24 Biz Hrs (INC, >95%) and <40 Biz Hrs (RITM, >90%); zero escalations to upper
-management -- avoiding estimated $50K+ in SLA penalty costs annually.
-- Served as SME for Elasticsearch integration across the Agentic AI team -- designed queries, troubleshot data retrieval, and ensured seamless
-integration for all agent use cases.
-- Provided hands-on assistance to Agentic AI and Data Engineering teams -- clarified ticket context, resolution patterns, and SLA implications,
-reducing knowledge bottlenecks and accelerating development timelines.
-- Automated scheduled data requests and dashboard refresh pipelines, preventing escalations and ensuring data availability with 100% accuracy
-across all accountable dashboards.
-- Maintained 100% compliance with security, leave, shift policies, and time-clocking accuracy throughout the review period.
-PROJECTS
-AI-Powered Agents for AIOps Nov 2024 - Present
-- Built 6 agents: Change Risk Assessment, SLA Breach Prediction, Event-Correlation-Bridge, Incident Correlation (Historical), Actionable-Insights,
-and Incident-Assignment -- automating risk evaluation, monitoring, and ticket routing; reduced incident resolution time by ~35% and cut manual
-triage effort by ~70%.
-- Containerized all agents using Docker and docker-compose for production-ready deployments; gained hands-on Kubernetes orchestration skills.
-Analytical Dashboards Nov 2023 - Present
-- Built and maintained Python-based dashboards (POS, Inventory, Global Resiliency, CSI) using Elasticsearch, Kibana, and SQL for data modeling,
-equipping executives with actionable visualizations in agile sprints.
-- Enhanced dashboards with Python collation scripts and automated ETL integrations, eliminating ~15 hours/week of manual data preparation and
-enabling real-time reporting.
-Service Management Sep 2023 - Present
-- Resolved 150+ ServiceNow (SNOW) incident/RITM tickets, fixing data visualization/control issues for reliable production support and customer
-deliverables.
-- Led account onboarding/offboarding processes, streamlined agile workflows -- reducing onboarding cycle time by ~30%, strengthening client trust
-and operational efficiency.
+Forward-deployed AI engineer with 3+ years at Kyndryl across service management, data engineering and
+agentic AI. Turn customer operational workflows into integrated, human-approved agents using Python,
+LangGraph, RAG and MCP, then demo, enable and troubleshoot them with technical stakeholders.
 TECHNICAL SKILLS
-AI/ML: LangGraph, LangChain, LLMs (GPT), Agentic AI, Prompt Engineering, RAG
-Languages: Python (3+ years), SQL, Java (Basics), C++
-Data & Analytics: Elasticsearch, Kibana, Logstash (ELK Stack), ETL Pipelines, Data Modeling, Real-Time Streaming
-DevOps & Cloud: Docker, Kubernetes, Azure, AWS, CI/CD
-Databases: Elasticsearch, SAP HANA, Oracle, MySQL Workbench
-Enterprise Tools: ServiceNow (SNOW), SAP, SAP T-Codes, Git/GitHub, Agile/Scrum
+Customer Delivery: Technical discovery, requirements translation, account enablement, demos, workshops,
+integration validation, stakeholder communication
+Agentic AI: LangGraph, LangChain, ReAct, RAG, BM25, TF-IDF, rank fusion, MCP, tool calling, multi-agent
+routing, agent memory, Human-in-the-Loop (HITL), LLM output validation
+Data & Backend: Python, pandas, SQL, Trino, Elasticsearch, PostgreSQL, pgvector, FastAPI, REST APIs, ETL
+Platforms & DevOps: Kubernetes, Docker, Git, CI/CD, ServiceNow, GLPI, Microsoft Teams Adaptive Cards
+Reliability & Governance: Checkpointing, retry/backoff, deterministic fallbacks, regression testing, tenant-
+scoped access, PII and retention controls, root cause analysis (RCA), YAML data catalogs
+EXPERIENCE
+Kyndryl, Bengaluru | Sep 2023 – Present
+Forward Deployed Engineer | 2025 – Present
+- Built and validated change, incident, SLA and endpoint agents with LangGraph, RAG and Bridge MCP,
+  connecting ServiceNow/GLPI evidence to LLM recommendations with HITL approval.
+- Led a five-day technical workshop in Milan on agent architecture, LangGraph orchestration, enterprise
+  integrations and deployment for developers, SREs and account teams.
+- Demonstrated Change Risk Assessment (CRA) agent enhancements and supported France and Italy
+  account enablement and mainframe architecture walkthroughs.
+- Translated customer workflows into API/tool contracts, source normalization, tenant-scoped data access
+  and test gates.
+- Troubleshot Bridge MCP, Elasticsearch, LLM output, Teams, API and Kubernetes issues, verifying
+  evidence quality, regression results and release readiness.
+Data Engineer, AIOps | 2024 – 2025
+- Built Python/pandas ETL and SQL/Elasticsearch indexing workflows for operational dashboards,
+  validating source-to-index mappings and data accuracy.
+- Connected service-management and monitoring data to reporting and agent-ready retrieval, improving
+  incident and change context.
+Service Management Specialist, IT Solutions | 2023 – 2024
+- Closed 1,100+ tickets; handled ServiceNow incidents and requests, access administration, escalations
+  and account onboarding/offboarding.
+KEY PROJECTS
+Change Risk Assessment (CRA)
+- Implemented CI and assignment-group correlation with historical change/incident retrieval using
+  BM25/TF-IDF and relevance filters.
+- Delivered evidence-based risk and readiness analysis supporting SME review and parallel batch
+  validation; worked with tenant-scoped long-term memory as advisory context.
+Auto Incident Remediation
+- Completed a dynamic, multi-customer solution: Azure Monitor alerts trigger a Logic App, which opens an
+  ITSM incident and calls a Function App to start diagnosis.
+- Designed flow covers HITL approval of proposed steps, agent-applied remediation and automated
+  documentation by a learning agent.
+Incident Investigation and RCA Orchestrator
+- Correlated incident history, change links and resolution evidence using ServiceNow/GLPI, Bridge MCP
+  and LangGraph, with HITL gates for sensitive steps.
+- Investigated read-only Ansible diagnostics, checkpoint pause/resume, notification errors and RCA
+  quality, requiring explicit statements of missing data.
+GCP Incident-Triage Agent
+- Integrated Compute Engine with LangGraph and Teams HITL for VM triage; debugged zone/region
+  routing, API gateway failures and deployment-image mismatches.
+Endpoint Intelligence (DWS / Actionable Insights)
+- Combined endpoint signals with CVE and end-of-life evidence to generate LLM impact narratives and
+  regression-tested recommendation cards.
+Business SLA and Quality Intelligence
+- Supported SLA breach monitoring, ticket-quality validation, customer-specific enhancements, group
+  routing and operational handover.
+Data Platform, Catalog and Dashboards
+- Created Elasticsearch-backed ETL and reporting for inventory, resiliency, service quality and operations.
+- Traced GitHub YAML loader metadata into PostgreSQL and Trino-compatible Elasticsearch references;
+  reviewed query permissions and tenant-filter enforcement assumptions.
+Production Reliability
+- Validated concurrent batch workers, retry with jitter, deterministic fallbacks, SQLite checkpoint/ledger
+  exports and CI/CD regression gates.
 EDUCATION
-Jain University  |  Master of Computer Applications (MCA) Jan 2024 - Feb 2026
-Bengaluru, India  |  CGPA: 9.4/10.0
-REVA University  |  Bachelor of Computer Applications (BCA) Sep 2020 - Apr 2023
-Bengaluru, India  |  CGPA: 8.2/10.0
-SOCIETIES & ACTIVITIES
-- Data Team -- TnI Team (AIOps), Kyndryl Solutions: Led team in process improvement, ticket closure, and cross-team knowledge sharing.
-- Volunteer Data Analyst, Kyndryl Solutions: Contributed to off-boarding ticket closure and process optimization across multiple accounts.
-- Fostered a culture of shared ownership, mentoring team members on Elasticsearch, data pipelines, and incident management best practices.
+MCA, Data Science, Jain University | 2024 – 2026 | CGPA 9.4/10
+BCA, Computer Applications, REVA University | 2020 – 2023 | CGPA 8.2/10
+CERTIFICATIONS
+Certified Agentic AI Engineer | Building with the Claude API | MCP Advanced Topics | Claude Code in Action

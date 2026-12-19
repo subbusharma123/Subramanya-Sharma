@@ -3,50 +3,73 @@ const main = document.getElementById('spa-root');
 
 // Projects reference with detailed descriptions
 const projectsMap = {
-  "AI-Powered Agents for AIOps": {
-    description: "Six AI-powered agents for change risk assessment, SLA breach prediction, incident correlation, and intelligent ticket routing using LangGraph and LangChain. Reduced manual triage by 60%, shortened resolution time by 35%, and saved $150K+ annually.",
-    skills: ["LangGraph", "Agentic AI", "LLMs", "LangChain", "Prompt Engineering", "Python", "Docker", "Kubernetes", "Azure", "AWS"]
+  "Change Risk Assessment (CRA)": {
+    description: "Correlated CI and assignment-group data with historical change/incident evidence using BM25/TF-IDF and relevance filters to produce evidence-based risk and readiness analysis for SME review.",
+    skills: ["LangGraph", "RAG", "BM25", "TF-IDF", "Rank Fusion", "ServiceNow", "GLPI", "Python"]
   },
-  "Analytical Dashboards & Executive Reporting": {
-    description: "Built and maintained dashboards for POS, inventory, resiliency, and customer satisfaction using Elasticsearch, Kibana, and SQL. Eliminated 15+ hours per week of manual reporting and achieved 100% data consistency.",
-    skills: ["Elasticsearch", "Kibana", "Logstash", "ETL Pipelines", "Data Modeling", "SQL", "Python", "Real-Time Streaming"]
+  "Auto Incident Remediation": {
+    description: "Multi-customer flow where Azure Monitor alerts trigger a Logic App, open an ITSM incident and call a Function App for diagnosis, with HITL approval, agent-applied remediation and automated documentation.",
+    skills: ["Azure Monitor", "Logic Apps", "Function Apps", "ServiceNow", "LangGraph", "HITL", "Python"]
   },
-  "Service Management Enablement": {
-    description: "Resolved 150+ ServiceNow incidents and RITM requests. Streamlined onboarding/offboarding workflows and reduced cycle time by 30% through process automation and improved escalation paths.",
-    skills: ["ServiceNow", "Agile/Scrum", "Python", "Git/GitHub"]
+  "Incident Investigation and RCA Orchestrator": {
+    description: "Correlated incident history, change links and resolution evidence with ServiceNow/GLPI, Bridge MCP and LangGraph, using HITL gates, read-only Ansible diagnostics and checkpoint pause/resume.",
+    skills: ["LangGraph", "Bridge MCP", "ServiceNow", "GLPI", "Ansible", "RCA", "SQLite"]
+  },
+  "GCP Incident-Triage Agent": {
+    description: "Integrated Compute Engine with LangGraph and Microsoft Teams HITL for VM triage, resolving zone/region routing, API gateway and deployment-image failures.",
+    skills: ["GCP", "Compute Engine", "LangGraph", "Teams Adaptive Cards", "REST APIs", "Kubernetes"]
+  },
+  "Endpoint Intelligence": {
+    description: "Combined endpoint signals with CVE and end-of-life evidence to generate LLM impact narratives and regression-tested recommendation cards for actionable insights.",
+    skills: ["Python", "LLM", "CVE", "EOL", "Elasticsearch", "RAG", "Regression Testing"]
+  },
+  "Data Platform and Dashboards": {
+    description: "Created Elasticsearch-backed ETL and reporting for inventory, resiliency, service quality and operations, tracing GitHub YAML loader metadata into PostgreSQL and Trino-compatible references.",
+    skills: ["Python", "pandas", "SQL", "Trino", "Elasticsearch", "PostgreSQL", "YAML", "FastAPI"]
   }
 };
 
 const skillDetails = {
-  "LangGraph": "Building multi-agent systems and stateful applications using LangGraph and LangChain workflows.",
-  "Agentic AI": "Designing and deploying autonomous AI agents that can plan, execute, and iterate on tasks.",
-  "LLMs": "Leveraging Large Language Models (OpenAI, Gemini) for natural language understanding and generation.",
+  "LangGraph": "Building stateful multi-agent systems with conditional routing, checkpoints and human approval gates.",
+  "Agentic AI": "Designing and deploying integrated agents grounded in enterprise evidence and scoped tool contracts.",
+  "LLMs": "Applying language models to evidence-grounded recommendations, impact narratives and operational workflows.",
   "LangChain": "Building context-aware applications by chaining LLM calls and integrating external tools.",
-  "RAG": "Implementing Retrieval-Augmented Generation to ground LLM responses in custom enterprise data.",
-  "Prompt Engineering": "Crafting and optimizing prompts to guide model behavior and ensure output quality.",
-  "Python": "Extensive experience (3+ years) in Python for data analysis, backend development, and automation.",
-  "SQL": "Proficient in writing complex SQL queries for data extraction, manipulation, and analytics.",
-  "Java": "Familiarity with core Java concepts and basic object-oriented application development.",
-  "C++": "Knowledge of fundamental C++ arrays, structures, and basic algorithms.",
-  "Elasticsearch": "Designing schemas and utilizing Elasticsearch for distributed search and analytics of large datasets.",
-  "Kibana": "Creating intuitive executive visualizations and dashboards to monitor metrics.",
-  "Logstash": "Configuring Logstash pipelines for data ingestion and integration into Elasticsearch.",
+  "RAG": "Implementing Retrieval-Augmented Generation to ground LLM responses in enterprise data such as incident history, changes and runbooks.",
+  "BM25": "Using lexical retrieval and relevance scoring over historical change and incident evidence.",
+  "TF-IDF": "Applying term-frequency/inverse-document-frequency weighting for correlation and retrieval.",
+  "Rank Fusion": "Combining retrieval signals to improve evidence quality for agent recommendations.",
+  "MCP": "Connecting LLM applications to external tools and enterprise systems through Model Context Protocol integrations.",
+  "Bridge MCP": "Bridging ServiceNow/GLPI evidence and diagnostics into LangGraph agent workflows.",
+  "HITL": "Keeping humans in the loop for sensitive recommendations and remediation steps.",
+  "ReAct": "Designing reasoning-and-acting agent loops with tool calls and observable intermediate steps.",
+  "Agent Memory": "Using scoped long-term and short-term memory as advisory context for agent workflows.",
+  "LLM Output Validation": "Validating model output against evidence, schemas and release gates before use.",
+  "Python": "Extensive experience in Python for agent workflows, data analysis, backend development and automation.",
+  "SQL": "Proficient in writing complex SQL queries for data extraction, manipulation and analytics.",
+  "Elasticsearch": "Designing schemas and using Elasticsearch for distributed search, indexing and analytics of large datasets.",
+  "Trino": "Working with Trino-compatible references for distributed query and catalog workflows.",
+  "PostgreSQL": "Modeling and querying relational data for operational reporting and metadata catalogs.",
+  "pgvector": "Using vector storage patterns for retrieval-oriented agent data.",
+  "FastAPI": "Building REST APIs that expose data and agent capabilities to integrated workflows.",
+  "pandas": "Using pandas for ETL, validation and analysis of operational datasets.",
   "ETL Pipelines": "Designing and maintaining Extract, Transform, Load (ETL) pipelines to reduce manual processing.",
   "Data Modeling": "Structuring schemas for operational databases to ensure robust efficiency.",
-  "Real-Time Streaming": "Handling streaming data in real-time for live dashboards and immediate actionable insights.",
   "Docker": "Containerizing applications using Docker and docker-compose for production-ready deployments.",
-  "Kubernetes": "Orchestrating containerized services and demonstrating orchestration skills.",
-  "Azure": "Deploying and managing cloud services and infrastructure on Microsoft Azure.",
-  "AWS": "Utilizing AWS services for versatile scalable cloud computing solutions.",
-  "CI/CD": "Familiar with continuous integration and continuous deployment pipeline concepts.",
-  "SAP HANA": "Working with SAP HANA in-memory database for high-performance analytics.",
-  "Oracle": "Working with Oracle databases and enterprise data management.",
-  "MySQL Workbench": "Managing MySQL databases, schema design, and query optimization.",
-  "ServiceNow": "Managing ITSM workflows, incident tracking, and resolution tracking within ServiceNow (SNOW).",
-  "SAP": "Experience with SAP systems and modules for enterprise resource planning.",
-  "SAP T-Codes": "Familiarity with SAP Transaction Codes for navigating and executing system functions.",
+  "Kubernetes": "Orchestrating containerized services and validating deployment readiness.",
+  "CI/CD": "Building regression-gated delivery pipelines with repeatable validation and release checks.",
+  "Checkpointing": "Persisting agent state so workflows can pause, resume and recover safely.",
+  "Retry/Backoff": "Applying retry with jitter and deterministic fallbacks for production reliability.",
+  "Tenant-Scoped Access": "Enforcing data boundaries and scoped access across multi-customer workflows.",
+  "RCA": "Investigating incident evidence and producing structured root cause analysis.",
+  "ServiceNow": "Managing ITSM workflows, incident tracking, and resolution tracking within ServiceNow.",
+  "GLPI": "Working with GLPI as a source of service-management evidence for agents and reporting.",
+  "Teams Adaptive Cards": "Building interactive approval and notification cards for Microsoft Teams workflows.",
+  "Azure Monitor": "Using Azure Monitor alerts as triggers for automated incident diagnosis workflows.",
+  "Logic Apps": "Orchestrating alert-to-ticket-to-diagnosis flows with Azure Logic Apps.",
+  "Function Apps": "Running diagnosis and automation steps as serverless functions.",
+  "GCP": "Working with Google Cloud Compute Engine for incident triage and VM diagnostics.",
   "Git/GitHub": "Using Git version control systems to collaborate efficiently in team environments and manage source code.",
-  "Agile/Scrum": "Participating in agile sprints to deliver executive-ready data visualizations incrementally."
+  "Agile/Scrum": "Participating in agile delivery ceremonies to ship customer-facing capabilities incrementally."
 };
 
 // Helper function to get projects using a specific skill
@@ -68,9 +91,9 @@ document.addEventListener('click', e => {
 
     if (skillDetails[skillName]) {
       document.getElementById('modalTitle').textContent = skillName;
-      
+
       let modalHTML = '<p style="margin-bottom: 1rem;">' + skillDetails[skillName] + '</p>';
-      
+
       const projects = getProjectsForSkill(skillName);
       if (projects.length > 0) {
         modalHTML += '<h4 style="margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--gold);">Projects using this skill:</h4>';
@@ -83,7 +106,7 @@ document.addEventListener('click', e => {
       } else {
         modalHTML += '<p style="margin-top: 1rem; font-size: 0.9rem; color: var(--fg-dim);">This skill is foundational and supports multiple projects.</p>';
       }
-      
+
       document.getElementById('modalDesc').innerHTML = modalHTML;
       modal.classList.add('active');
     }

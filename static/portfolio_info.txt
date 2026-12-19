@@ -1,60 +1,69 @@
 PROFILE
 Name: Subramanya Sharma B.G.
-Role: AI and Data Engineer
+Role: Forward Deployed AI Engineer
 Location: Bengaluru, India
 Email: subramanyasharma987@gmail.com
 Phone: +91-9901526720
 GitHub: https://github.com/subbusharma123
 LinkedIn: https://www.linkedin.com/in/subramanya-sharma-b-g/
+Portfolio: https://subramanya-portfolio.onrender.com
 
 SUMMARY
-AI and Data Engineer with 2.5+ years of experience building production-grade agentic AI systems, observability platforms, and scalable data pipelines. Strong focus on LangGraph, LangChain, Elasticsearch, ETL automation, and enterprise incident operations.
+Forward-deployed AI engineer with 3+ years at Kyndryl across service management, data engineering and agentic AI. Turns customer operational workflows into integrated, human-approved agents using Python, LangGraph, RAG and MCP, then demos, enables and troubleshoots them with technical stakeholders.
 
 CURRENT ROLE
-Company: Kyndryl Solutions
-Title: Data Engineer and AI/ML Developer
+Company: Kyndryl
+Title: Forward Deployed Engineer (2025 - Present)
+Earlier Roles: Data Engineer, AIOps (2024 - 2025); Service Management Specialist, IT Solutions (2023 - 2024)
 Duration: Sep 2023 to Present
 
 CORE IMPACT
-- Designed and deployed 6 autonomous AI agents for AIOps workflows.
-- Reduced manual intervention by around 60 percent.
-- Saved around 200+ engineer-hours per month.
-- Estimated annual operational savings above USD 150,000.
-- Improved data processing performance by around 40 percent.
-- Maintained SLA outcomes above 95 percent for key incident classes.
+- Built and validated change, incident, SLA and endpoint agents with LangGraph, RAG and Bridge MCP using HITL approval.
+- Led a five-day technical workshop in Milan on agent architecture, LangGraph orchestration, enterprise integrations and deployment.
+- Demonstrated CRA agent enhancements and supported France and Italy account enablement and mainframe architecture walkthroughs.
+- Closed 1,100+ tickets while handling ServiceNow incidents and requests, access administration, escalations and account onboarding/offboarding.
+- Translated customer workflows into API/tool contracts, source normalization, tenant-scoped data access and test gates.
 
-AGENT SYSTEMS DELIVERED
-- Change Request Risk Assessment Agent
-- Business SLA Breach Prediction Agent
-- Event Correlation Bridge Agent
-- Incident Correlation with Historical Data Agent
-- Actionable Insights Agent
-- Incident Assignment Agent
+KEY PROJECTS
+- Change Risk Assessment (CRA): CI/assignment-group correlation with historical change/incident retrieval using BM25/TF-IDF and relevance filters.
+- Auto Incident Remediation: Azure Monitor alerts, Logic Apps, ITSM ticketing, Function App diagnosis, HITL approval and automated documentation.
+- Incident Investigation and RCA Orchestrator: ServiceNow/GLPI evidence, Bridge MCP, LangGraph, read-only Ansible diagnostics and checkpoint pause/resume.
+- GCP Incident-Triage Agent: Compute Engine VM triage with LangGraph and Teams HITL; resolved routing, API gateway and image failures.
+- Endpoint Intelligence (DWS / Actionable Insights): endpoint signals with CVE/EOL evidence, LLM impact narratives and regression-tested recommendations.
+- Business SLA and Quality Intelligence: SLA breach monitoring, ticket-quality validation, customer enhancements, group routing and handover.
+- Data Platform, Catalog and Dashboards: Elasticsearch-backed ETL/reporting with GitHub YAML metadata, PostgreSQL and Trino-compatible references.
+- Production Reliability: concurrent batch workers, retry with jitter, deterministic fallbacks, SQLite checkpoints and CI/CD regression gates.
 
 KEY SKILLS
-AI and LLM:
-- LangGraph, LangChain, Agentic AI, RAG, Prompt Engineering
+Customer Delivery:
+- Technical discovery, requirements translation, account enablement, demos, workshops, integration validation, stakeholder communication
 
-Programming:
-- Python, SQL, Java (basic), C++
+Agentic AI:
+- LangGraph, LangChain, ReAct, RAG, BM25, TF-IDF, rank fusion, MCP, tool calling, multi-agent routing, agent memory, Human-in-the-Loop (HITL), LLM output validation
 
-Data and Analytics:
-- Elasticsearch, Kibana, Logstash, ETL Pipelines, Data Modeling
+Data and Backend:
+- Python, pandas, SQL, Trino, Elasticsearch, PostgreSQL, pgvector, FastAPI, REST APIs, ETL
 
-Cloud and DevOps:
-- Docker, Kubernetes, Azure, AWS, CI/CD
+Platforms and DevOps:
+- Kubernetes, Docker, Git, CI/CD, ServiceNow, GLPI, Microsoft Teams Adaptive Cards
 
-Enterprise Platforms:
-- ServiceNow (SNOW), SAP, Git/GitHub, Agile/Scrum
+Reliability and Governance:
+- Checkpointing, retry/backoff, deterministic fallbacks, regression testing, tenant-scoped access, PII and retention controls, root cause analysis (RCA), YAML data catalogs
 
 EDUCATION
-- MCA, Jain University, Bengaluru (2024 to 2026), CGPA 9.4/10.0
-- BCA, REVA University, Bengaluru (2020 to 2023), CGPA 8.2/10.0
+- MCA, Data Science, Jain University (2024 to 2026), CGPA 9.4/10
+- BCA, Computer Applications, REVA University (2020 to 2023), CGPA 8.2/10
+
+CERTIFICATIONS
+- Certified Agentic AI Engineer
+- Building with the Claude API
+- MCP Advanced Topics
+- Claude Code in Action
 
 WORK STYLE
-- Strong production ownership and SLA accountability.
-- Comfortable with cross-team collaboration and stakeholder communication.
-- Focused on practical automation and measurable business outcomes.
+- Grounds recommendations in integrated enterprise evidence and keeps humans in the loop for sensitive steps.
+- Translates customer workflows into contracts, normalized sources, scoped access and test gates.
+- Comfortable with demos, workshops, account enablement, troubleshooting and release readiness.
 
 ASSISTANT INSTRUCTIONS
 - Prefer answers grounded in this portfolio context for profile-related questions.
