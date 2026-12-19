@@ -1,0 +1,100 @@
+2026-08-02T18:28:38.450094727Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/tenacity/__init__.py", line 418, in exc_check
+2026-08-02T18:28:38.450096607Z     raise retry_exc.reraise()
+2026-08-02T18:28:38.450098648Z           ~~~~~~~~~~~~~~~~~^^
+2026-08-02T18:28:38.450100508Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/tenacity/__init__.py", line 185, in reraise
+2026-08-02T18:28:38.450102408Z     raise self.last_attempt.result()
+2026-08-02T18:28:38.450104298Z           ~~~~~~~~~~~~~~~~~~~~~~~~^^
+2026-08-02T18:28:38.450106268Z   File "/opt/render/project/python/Python-3.13.4/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+2026-08-02T18:28:38.450108128Z     return self.__get_result()
+2026-08-02T18:28:38.450110038Z            ~~~~~~~~~~~~~~~~~^^
+2026-08-02T18:28:38.450111978Z   File "/opt/render/project/python/Python-3.13.4/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+2026-08-02T18:28:38.450113818Z     raise self._exception
+2026-08-02T18:28:38.450115689Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/tenacity/__init__.py", line 478, in __call__
+2026-08-02T18:28:38.450117539Z     result = fn(*args, **kwargs)
+2026-08-02T18:28:38.450119509Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/langchain_google_genai/chat_models.py", line 192, in _chat_with_retry
+2026-08-02T18:28:38.450121469Z     raise e
+2026-08-02T18:28:38.450123339Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/langchain_google_genai/chat_models.py", line 176, in _chat_with_retry
+2026-08-02T18:28:38.450125279Z     return generation_method(**kwargs)
+2026-08-02T18:28:38.450149491Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 1122, in stream_generate_content
+2026-08-02T18:28:38.450153381Z     response = rpc(
+2026-08-02T18:28:38.450156301Z         request,
+2026-08-02T18:28:38.450159272Z     ...<2 lines>...
+2026-08-02T18:28:38.450162492Z         metadata=metadata,
+2026-08-02T18:28:38.450165532Z     )
+2026-08-02T18:28:38.450168722Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/google/api_core/gapic_v1/method.py", line 128, in __call__
+2026-08-02T18:28:38.450171533Z     return wrapped_func(*args, **kwargs)
+2026-08-02T18:28:38.450174523Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+2026-08-02T18:28:38.450177413Z     return retry_target(
+2026-08-02T18:28:38.450180263Z         target,
+2026-08-02T18:28:38.450183193Z     ...<3 lines>...
+2026-08-02T18:28:38.450186103Z         on_error=on_error,
+2026-08-02T18:28:38.450188884Z     )
+2026-08-02T18:28:38.450192324Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+2026-08-02T18:28:38.450195474Z     next_sleep = _retry_error_helper(
+2026-08-02T18:28:38.450197714Z         exc,
+2026-08-02T18:28:38.450205185Z     ...<6 lines>...
+2026-08-02T18:28:38.450207115Z         timeout,
+2026-08-02T18:28:38.450208955Z     )
+2026-08-02T18:28:38.450210965Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/google/api_core/retry/retry_base.py", line 216, in _retry_error_helper
+2026-08-02T18:28:38.450212945Z     raise final_exc from source_exc
+2026-08-02T18:28:38.450214835Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+2026-08-02T18:28:38.450216785Z     result = target()
+2026-08-02T18:28:38.450218786Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+2026-08-02T18:28:38.450220686Z     return func(*args, **kwargs)
+2026-08-02T18:28:38.450222576Z   File "/opt/render/project/src/.venv/lib/python3.13/site-packages/google/api_core/grpc_helpers.py", line 153, in error_remapped_callable
+2026-08-02T18:28:38.450224516Z     raise exceptions.from_grpc_error(exc) from exc
+2026-08-02T18:28:38.450227206Z google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+2026-08-02T18:28:38.450229096Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+2026-08-02T18:28:38.450234577Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+2026-08-02T18:28:38.450236627Z * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+2026-08-02T18:28:38.450298741Z Please retry in 21.592829903s. [links {
+2026-08-02T18:28:38.450306472Z   description: "Learn more about Gemini API quotas"
+2026-08-02T18:28:38.450309802Z   url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+2026-08-02T18:28:38.450312872Z }
+2026-08-02T18:28:38.450316202Z , violations {
+2026-08-02T18:28:38.450319512Z   quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+2026-08-02T18:28:38.450322343Z   quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+2026-08-02T18:28:38.450325353Z   quota_dimensions {
+2026-08-02T18:28:38.450328253Z     key: "model"
+2026-08-02T18:28:38.450330943Z     value: "gemini-2.0-flash"
+2026-08-02T18:28:38.450333544Z   }
+2026-08-02T18:28:38.450336254Z   quota_dimensions {
+2026-08-02T18:28:38.450339204Z     key: "location"
+2026-08-02T18:28:38.450342134Z     value: "global"
+2026-08-02T18:28:38.450344794Z   }
+2026-08-02T18:28:38.450347885Z }
+2026-08-02T18:28:38.450351005Z violations {
+2026-08-02T18:28:38.450353935Z   quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+2026-08-02T18:28:38.450356865Z   quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+2026-08-02T18:28:38.450359745Z   quota_dimensions {
+2026-08-02T18:28:38.450362615Z     key: "model"
+2026-08-02T18:28:38.450365566Z     value: "gemini-2.0-flash"
+2026-08-02T18:28:38.450368566Z   }
+2026-08-02T18:28:38.450371556Z   quota_dimensions {
+2026-08-02T18:28:38.450374766Z     key: "location"
+2026-08-02T18:28:38.450377696Z     value: "global"
+2026-08-02T18:28:38.450380637Z   }
+2026-08-02T18:28:38.450383967Z }
+2026-08-02T18:28:38.450386887Z violations {
+2026-08-02T18:28:38.450389867Z   quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+2026-08-02T18:28:38.450400258Z   quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+2026-08-02T18:28:38.450403178Z   quota_dimensions {
+2026-08-02T18:28:38.450405809Z     key: "model"
+2026-08-02T18:28:38.450408409Z     value: "gemini-2.0-flash"
+2026-08-02T18:28:38.450411009Z   }
+2026-08-02T18:28:38.450414009Z   quota_dimensions {
+2026-08-02T18:28:38.450416789Z     key: "location"
+2026-08-02T18:28:38.450419639Z     value: "global"
+2026-08-02T18:28:38.450422499Z   }
+2026-08-02T18:28:38.45042526Z }
+2026-08-02T18:28:38.45042787Z , retry_delay {
+2026-08-02T18:28:38.45043038Z   seconds: 21
+2026-08-02T18:28:38.45043307Z }
+2026-08-02T18:28:38.450435831Z ]
+2026-08-02T18:28:38.451287759Z 127.0.0.1 - - [02/Aug/2026:18:28:38 +0000] "POST /api/ai-chat HTTP/1.1" 500 62 "https://subramanya-portfolio.onrender.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 OPR/133.0.0.0 (Edition ms_store_gx)"
+2026-08-02T18:29:13.678399761Z 127.0.0.1 - - [02/Aug/2026:18:29:13 +0000] "GET /about HTTP/1.1" 200 7088 "https://subramanya-portfolio.onrender.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 OPR/133.0.0.0 (Edition ms_store_gx)"
+2026-08-02T18:29:14.094215566Z 127.0.0.1 - - [02/Aug/2026:18:29:14 +0000] "GET /static/js/gallery.js HTTP/1.1" 304 0 "https://subramanya-portfolio.onrender.com/about" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 OPR/133.0.0.0 (Edition ms_store_gx)"
+2026-08-02T18:29:14.104698782Z 127.0.0.1 - - [02/Aug/2026:18:29:14 +0000] "GET /static/css/gallery.css HTTP/1.1" 304 0 "https://subramanya-portfolio.onrender.com/about" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 OPR/133.0.0.0 (Edition ms_store_gx)"
+2026-08-02T18:29:19.097544285Z 127.0.0.1 - - [02/Aug/2026:18:29:19 +0000] "GET / HTTP/1.1" 200 5034 "https://subramanya-portfolio.onrender.com/about" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 OPR/133.0.0.0 (Edition ms_store_gx)"
+2026-08-02T18:29:19.365320734Z 127.0.0.1 - - [02/Aug/2026:18:29:19 +0000] "GET /static/css/gallery.css HTTP/1.1" 304 0 "https://subramanya-portfolio.onrender.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 OPR/133.0.0.0 (Edition ms_store_gx)"
+2026-08-02T18:29:19.382992311Z 127.0.0.1 - - [02/Aug/2026:18:29:19 +0000] "GET /static/js/gallery.js HTTP/1.1" 304 0 "https://subramanya-portfolio.onrender.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 OPR/133.0.0.0 (Edition ms_store_gx)"

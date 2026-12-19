@@ -1,72 +1,79 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
-  <meta name="theme-color" content="#667eea"> <!-- Android toolbar colour -->
-  <meta name="description" content="Portfolio of Subramanya Sharma B.G. — AI Data Engineer specializing in Agentic AI, Elasticsearch, Python, and enterprise observability.">
-  <title>Experience – Subramanya Sharma</title>
-
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap" rel="stylesheet" />
-
-  <!-- Font Awesome 6 (free) -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
-  <!-- Your styles & scripts -->
-  <link rel="stylesheet" href="/static/css/spa.css" />
-  <script defer src="/static/js/spa.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience — Subramanya Sharma B.G.</title>
+  <meta name="description" content="Experience of Subramanya Sharma B.G., Forward Deployed AI Engineer at Kyndryl.">
+  <link rel="stylesheet" href="/static/css/spa.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="/static/js/spa.js" defer></script>
 </head>
-
 <body>
-  <!-- ===== NAVBAR ===== -->
+<div id="spa-root">
   <nav class="navbar">
-    <div class="logo">AI & Data Engineer</div>
-    <ul class="nav-links">
-      <li><a href="/" data-link><i class="fa-solid fa-house"></i></a></li>
-      <li><a href="/about" data-link>About</a></li>
-      <li><a href="/experience" data-link>Experience</a></li>
-      <li><a href="/projects" data-link>Projects</a></li>
-      <li><a href="/skills" data-link>Skills</a></li>
-      <li><a href="/contact" data-link>Contact</a></li>
-      <li><a href="/certifications" data-link>Certifications</a></li>
-      <li><a href="/static/docs/Subramanya_Sharma_B_G_Resume.pdf" class="btn-download" target="_blank">View Resume <i
-        class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
-    </ul>
-    <div class="hamburger" id="hamburger">&#9776;</div>
+    <div class="nav-container">
+      <a href="/" data-link class="logo">◈ Subramanya Sharma <b>B.G.</b></a>
+      <div class="nav-links">
+        <a href="/portfolio" data-link>Portfolio</a>
+        <a href="/experience" data-link>Experience</a>
+        <a href="/skills" data-link>Skills</a>
+        <a href="/certifications" data-link>Certifications</a>
+        <a href="/about" data-link>About</a>
+        <a href="/resume-view" target="_blank">Resume</a>
+      </div>
+    </div>
   </nav>
 
-  <!-- ===== PAGE CONTENT ===== -->
-  <main id="spa-root">
-    
-<section class="section">
-  <h2>Experience</h2>
-
-  <div class="card interactive-card">
-    <h3>Data Engineer & AI/ML Developer – Kyndryl Solutions</h3>
-    <span class="date">Sep 2023 – Present | Bengaluru, India</span>
-    <div class="collapsible-content">
-      <ul>
-        <li><strong>Product Impact:</strong> Launched 6 autonomous agents that reduced manual triage by ~60% and shortened mean time to resolution by ~35% across monitored services.</li>
-        <li><strong>Business Outcomes:</strong> Achieved estimated operational savings of $150K+ annually by automating risk scoring, SLA monitoring, and intelligent ticket routing.</li>
-        <li><strong>Data & Observability:</strong> Engineered high-throughput ETL pipelines and Elasticsearch schemas supporting real-time dashboards used by executives and SRE teams.</li>
-        <li><strong>Operational Reliability:</strong> Maintained SLA compliance (>95% for incidents) through monitoring, alerting, and automated remediation playbooks integrated with ServiceNow.
-        </li>
-        <li><strong>Cross-team Leadership:</strong> Served as SME for observability tooling and mentored engineers on data quality, search performance, and production readiness.</li>
-        <li><strong>Deployment & Scale:</strong> Containerized services with Docker, prepared agents for Kubernetes orchestration, and implemented CI/CD for reliable rollouts.</li>
-      </ul>
+  <section class="page-section">
+    <div class="section-header">
+      <div class="section-label">Career Journey</div>
+      <h2>Work Experience &amp; Education</h2>
+      <p>3+ years at Kyndryl across forward deployment, AIOps data engineering and service management</p>
     </div>
-    <div class="toggle-btn"><i class="fa-solid fa-chevron-down"></i> Show Details</div>
-  </div>
-</section>
-
-  </main>
-
-  <!-- ===== FOOTER ===== -->
-  <footer>
-    <p>© <span id="year"></span> Subramanya Sharma B.G.</p>
-  </footer>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">2025 – Present · Kyndryl, Bengaluru</div>
+        <div class="timeline-card tl-work">
+          <h3>Forward Deployed Engineer</h3>
+          <p>Built and validated change, incident, SLA and endpoint agents with LangGraph, RAG and Bridge MCP, connecting ServiceNow/GLPI evidence to LLM recommendations with HITL approval.</p>
+          <p>Led a five-day technical workshop in Milan on agent architecture, LangGraph orchestration, enterprise integrations and deployment for developers, SREs and account teams.</p>
+          <p>Demonstrated CRA agent enhancements and supported France and Italy account enablement and mainframe architecture walkthroughs.</p>
+          <p>Translated customer workflows into API/tool contracts, source normalization, tenant-scoped data access and test gates.</p>
+          <p>Troubleshot Bridge MCP, Elasticsearch, LLM output, Teams, API and Kubernetes issues, verifying evidence quality, regression results and release readiness.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2024 – 2025 · Kyndryl, Bengaluru</div>
+        <div class="timeline-card tl-work">
+          <h3>Data Engineer, AIOps</h3>
+          <p>Built Python/pandas ETL and SQL/Elasticsearch indexing workflows for operational dashboards, validating source-to-index mappings and data accuracy.</p>
+          <p>Connected service-management and monitoring data to reporting and agent-ready retrieval, improving incident and change context.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2023 – 2024 · Kyndryl, Bengaluru</div>
+        <div class="timeline-card tl-work">
+          <h3>Service Management Specialist, IT Solutions</h3>
+          <p>Closed 1,100+ tickets; handled ServiceNow incidents and requests, access administration, escalations and account onboarding/offboarding.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2024 – 2026 · Data Science</div>
+        <div class="timeline-card tl-edu">
+          <h3>MCA, Jain University</h3>
+          <p>CGPA 9.4/10</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2020 – 2023</div>
+        <div class="timeline-card tl-edu">
+          <h3>BCA, REVA University</h3>
+          <p>CGPA 8.2/10</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
 </body>
-
 </html>
